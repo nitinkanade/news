@@ -1,10 +1,11 @@
 {
   "appConfig": {
     "maxArchiveDays": 30,
-    "forceUpdateAfter": "2026-12-19T06:00:00+05:30",
+    "forceUpdateAfter": "2026-12-20T06:00:00+05:30",
     "currentAffairsTopicId": "current_affairs"
   },
   "availableDates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-13",
@@ -33,12 +34,11 @@
     "2026-11-19",
     "2026-11-18",
     "2026-11-17",
-    "2026-11-16",
-    "2026-11-15"
+    "2026-11-16"
   ],
   "dateRange": {
-    "latest": "2026-12-18",
-    "earliest": "2026-11-15"
+    "latest": "2026-12-19",
+    "earliest": "2026-11-16"
   },
   "totalArchivedQuizzes": 30
 }
